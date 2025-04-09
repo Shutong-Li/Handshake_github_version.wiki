@@ -28,10 +28,14 @@ All requirements can be found in requirements.txt
 
 # For non-developing user:
 1. Click login or register to login/create an account. <br>
-![Login pic](https://stgit.dcs.gla.ac.uk/team-project-h/2024/sh21/sh21-main/-/wikis/imageFolder/login2.png)
+![image](https://github.com/user-attachments/assets/f711172b-f423-4518-a77f-c7588b1019fa)
+
 2. Click noticeboard for browsing all current events, or create event and post within the same page.<br>
-![Noticeboard Screenshot](https://stgit.dcs.gla.ac.uk/team-project-h/2024/sh21/sh21-main/-/wikis/imageFolder/noticeboard.png)
+![image](https://github.com/user-attachments/assets/78ee1aa1-c749-4c03-8412-20cd6184d3f7)
+
 3. Create VIP account for advanced function such as upload PDF.<br>
-![VIP pic](https://stgit.dcs.gla.ac.uk/team-project-h/2024/sh21/sh21-main/-/wikis/imageFolder/VIP2.png)
+![image](https://github.com/user-attachments/assets/dfdb9d8c-5231-4303-ba95-8eec26423629)
+
 4. Click Search for search function, you may also use filters in the search for advance searching.<br>
-![Search pic](https://stgit.dcs.gla.ac.uk/team-project-h/2024/sh21/sh21-main/-/wikis/imageFolder/search.png)
+![image](https://github.com/user-attachments/assets/58064471-6974-4547-8eab-45e3084d2620)
+
